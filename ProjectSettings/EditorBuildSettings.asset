@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/0 - ScenePicker.unity
+    guid: c116bd3d8e877124fbf611b84b159ac9
+  - enabled: 1
+    path: Assets/Scenes/1 - ObjectPlacer.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 1
+    path: Assets/Scenes/2 - ObjectExaminer.unity
+    guid: 873e5d10368fa9d4bb909e1289d208e0
+  - enabled: 1
+    path: Assets/Scenes/3 - MagicBox.unity
+    guid: 58d0cac5a3f0046449492e23e2e40002
+  - enabled: 1
+    path: Assets/Scenes/4 - Desktop Car.unity
+    guid: b999b3af1d11c0646b2211a4dd753963
+  - enabled: 1
+    path: Assets/Scenes/5 - Driveway Mode.unity
+    guid: e29839def8aa95747bae6e828b96d9f0
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 5eaa9414485802a47afd75bdd2fc61f7, type: 2}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 6d74219dbfd9ff54585555de8973df9a, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f3ac8c76c5478d34482ebe5876a012b2, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 5fbb73164add6e14cbd36ee13813b06f, type: 2}
